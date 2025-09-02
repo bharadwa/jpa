@@ -23,6 +23,6 @@ public class StudentServiceImpl implements StudentService {
 
     @Override
     public List<Student> findAllStudents(long courseId) {
-        return this.studentRepository.findAllByCoursesId(courseId);
+        return this.studentRepository.findStudentsByCoursesId(courseId);
      }
 }
